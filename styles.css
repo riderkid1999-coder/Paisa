@@ -11,3 +11,5 @@ label{display:block;margin:.7rem 0;color:var(--dim)}label input,label select,#q{
 nav{position:fixed;inset:auto 0 0;display:flex;background:var(--card);padding-bottom:env(safe-area-inset-bottom)}nav button{flex:1;border:0;border-radius:0;color:var(--dim)}nav .on{color:var(--gold)}
 dialog{width:min(94vw,30rem);max-height:90dvh;background:var(--bg);color:var(--text);border:1px solid var(--gold);border-radius:.8rem}dialog::backdrop{background:#000a}#err{color:var(--out)}
 progress{width:100%;accent-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem}.hide main :is(b,h1,.income,.expense){filter:blur(7px)}.locked>*{visibility:hidden}@media print{:root{--bg:#fff;--text:#000;--dim:#333;--in:#000;--out:#000;color-scheme:light}main label,.tools,nav,#add{display:none}main{padding:0}}
+.locked{min-height:100vh}

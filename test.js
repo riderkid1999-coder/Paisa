@@ -14,3 +14,6 @@ const r=recur({tx:[],recurring:[{id:'r',every:'month',next:'2027-01-31',day:31,l
 a.deepEqual(r.tx.map(t=>t.date),['2027-01-31','2027-02-28','2027-03-31']);a.equal(recur(r,'2027-05-01'),r);
 a.equal(weekSpent([{type:'expense',amount:7,date:'2026-12-28'}],'2027-01-01'),7);
 console.log('Step 2 tests passed');
+const {emi,sip,payoff}=require('./calcs.js');
+a.equal(Math.round(emi(100000,12,12)),8885);a.equal(sip(1000,0,12),12000);a.equal(payoff(1000,0,100),10);a.equal(payoff(100000,24,1000),null);
+console.log('Step 3 tests passed');
